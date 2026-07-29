@@ -8,7 +8,7 @@ A controlled proof-of-concept investigating whether jointly learning parameter u
 
 <p align="center">
 
-&#x20; <img src="figures\square\_grid.png" alt="DELO square-function regression grid" width="100%">
+&#x20; <img src="figures/square\_grid.png" alt="DELO square-function regression grid" width="100%">
 
 </p>
 
@@ -210,7 +210,7 @@ The result also cannot be explained by either component in isolation:
 
 <p align="center">
 
-&#x20; <img src="figures\representative\_grid.png" alt="Representative learned square functions for the four training regimes" width="100%">
+&#x20; <img src="figures/representative\_grid.png" alt="Representative learned square functions for the four training regimes" width="100%">
 
 </p>
 
