@@ -147,7 +147,6 @@ python grid_search_cumulative.py \
   --test-end 1 \
   --lr 0.003 \
   --function square \
-  --weight-growth 1.005 \
   --replay-buffer-size 1024 \
   --replay-batch-size 128 \
   --replay-recent-size 32 \
