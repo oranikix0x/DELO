@@ -45,13 +45,13 @@ At every training batch, Adam proposes an update for the task model. The learned
 
 The applied update is a mixture:
 
-$$
+```math
 \Delta\theta
 =
 (1-w)\Delta\theta_{\mathrm{Adam}}
 +
-w\Delta\theta_{\mathrm{LO}},
-$$
+w\Delta\theta_{\mathrm{LO}}
+```
 
 where $w$ is the **LO update weight**:
 
